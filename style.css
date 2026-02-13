@@ -1,0 +1,110 @@
+@media (min-width: 800px) {
+  /* forside */
+  .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+
+  body {
+    background-color: #561262; /* lyserød */
+    font-family: Arial, sans-serif;
+    padding: 20px;
+  }
+
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stats-image {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .stats-text {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  /* min computer */
+
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  /* operativesystemer */
+
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+  }
+
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+  }
+
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+  }
+
+  /* lavet en ny klasse til "mac" billede */
+  .mac {
+    margin-top: 100px;
+  }
+
+  /* lavet en ny klasse til "computer" billede */
+  .computer {
+    margin-left: 450px;
+  }
+
+  .windows-tekst {
+    margin-top: 3rem;
+  }
+
+  /* komponenter */
+
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+
+  .sidste-billeder {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .grid_1-1-1-1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* galleri */
+
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1rem;
+  }
+  .span_2x2 {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .span_3x1 {
+    grid-column: span 3;
+  }
+
+  .span_2x1 {
+    grid-column: span 2;
+  }
+}
